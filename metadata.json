@@ -1,0 +1,6 @@
+{
+  "name": "LeadIQ",
+  "description": "AI-Powered Lead Intelligence, Conversion Prediction & Customer Reactivation Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

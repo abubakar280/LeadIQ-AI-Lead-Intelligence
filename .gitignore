@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env*
+!.env.example
+
+# Build outputs
+build/
+dist/
+coverage/
+
+# Private local data & runtime databases
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.csv
+
+# Logs, OS & verification artifacts
+.DS_Store
+*.log
+.playwright-cli/
